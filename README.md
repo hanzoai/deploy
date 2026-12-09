@@ -56,3 +56,7 @@ advance a service already pinned to a release, so shipping means cutting a
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+## Hanzo Consensus architecture
+
+CD reconciles Git/Universe into resource specifications; Operator owns workload reconciliation and observed status. Hanzo Consensus supplies ordered placement and fencing decisions, not a competing GitOps reconciler. Cloud and blockchain networks share a lifecycle contract. Require pinned verified releases and serialized safety-sensitive promotion and upgrades. See [HIP-0125](https://github.com/hanzoai/hips/blob/main/HIPs/hip-0125-consensus-plugin-placement-platform.md). This is the target integration contract, not a claim of shipped implementation.
