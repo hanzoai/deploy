@@ -9,8 +9,8 @@ import {services} from '../../../shared/services';
 const ReplaceWarning = () => (
     <div>
         <p>
-            Hanzo CD will sync using <strong>kubectl replace/create</strong>. This operation <strong>forces resource deletion and recreation</strong>. Proceed only if you understand
-            the risks.
+            Hanzo CD will sync using <strong>kubectl replace/create</strong>. This operation <strong>forces resource deletion and recreation</strong>. Proceed only if you
+            understand the risks.
         </p>
     </div>
 );
