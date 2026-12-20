@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/hanzoai/cd/gitops-engine/pkg/diff"
 	jsonpatch "github.com/evanphx/json-patch"
+	"github.com/hanzoai/cd/gitops-engine/pkg/diff"
 	"github.com/itchyny/gojq"
 	log "github.com/sirupsen/logrus"
 	"k8s.io/apimachinery/pkg/apis/meta/v1/unstructured"

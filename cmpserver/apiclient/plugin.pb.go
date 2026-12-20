@@ -6,8 +6,8 @@ package apiclient
 import (
 	context "context"
 	fmt "fmt"
-	apiclient "github.com/hanzoai/cd/reposerver/apiclient"
 	proto "github.com/gogo/protobuf/proto"
+	apiclient "github.com/hanzoai/cd/reposerver/apiclient"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"

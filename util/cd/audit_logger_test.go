@@ -19,7 +19,7 @@ import (
 const (
 	_somecomponent = "somecomponent"
 	_test          = "test"
-	_cdNs      = "cd"
+	_cdNs          = "cd"
 	_targetNs      = "target-namespace"
 )
 

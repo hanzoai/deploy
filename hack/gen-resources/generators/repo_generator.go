@@ -94,7 +94,7 @@ func (rg *RepoGenerator) Generate(opts *util.GenerateOpts) error {
 				Namespace:    opts.Namespace,
 				Labels: map[string]string{
 					"app.kubernetes.io/generated-by": "cd-generator",
-					"cd.hanzo.ai/secret-type": "repository",
+					"cd.hanzo.ai/secret-type":        "repository",
 				},
 				Annotations: map[string]string{
 					"managed-by": "cd.hanzo.ai",

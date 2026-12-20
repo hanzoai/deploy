@@ -35,8 +35,8 @@ import (
 )
 
 type settingsOpts struct {
-	cdCMPath        string
-	cdSecretPath    string
+	cdCMPath            string
+	cdSecretPath        string
 	loadClusterSettings bool
 	clientConfig        clientcmd.ClientConfig
 }

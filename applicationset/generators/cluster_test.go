@@ -41,8 +41,8 @@ func TestGenerateParams(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "staging",
-					"org":                            "foo",
+					"environment":             "staging",
+					"org":                     "foo",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "staging",
@@ -65,8 +65,8 @@ func TestGenerateParams(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "production",
-					"org":                            "bar",
+					"environment":             "production",
+					"org":                     "bar",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "production",
@@ -356,8 +356,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "staging",
-					"org":                            "foo",
+					"environment":             "staging",
+					"org":                     "foo",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "staging",
@@ -380,8 +380,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "production",
-					"org":                            "bar",
+					"environment":             "production",
+					"org":                     "bar",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "production",
@@ -426,8 +426,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "production",
-							"org":                            "bar",
+							"environment":             "production",
+							"org":                     "bar",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "production",
@@ -452,8 +452,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "staging",
-							"org":                            "foo",
+							"environment":             "staging",
+							"org":                     "foo",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "staging",
@@ -507,8 +507,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "production",
-							"org":                            "bar",
+							"environment":             "production",
+							"org":                     "bar",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "production",
@@ -523,8 +523,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "staging",
-							"org":                            "foo",
+							"environment":             "staging",
+							"org":                     "foo",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "staging",
@@ -554,8 +554,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "production",
-							"org":                            "bar",
+							"environment":             "production",
+							"org":                     "bar",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "production",
@@ -595,8 +595,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "production",
-							"org":                            "bar",
+							"environment":             "production",
+							"org":                     "bar",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "production",
@@ -614,8 +614,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "staging",
-							"org":                            "foo",
+							"environment":             "staging",
+							"org":                     "foo",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "staging",
@@ -658,8 +658,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "staging",
-							"org":                            "foo",
+							"environment":             "staging",
+							"org":                     "foo",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "staging",
@@ -722,8 +722,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 							"metadata": map[string]any{
 								"labels": map[string]string{
 									"cd.hanzo.ai/secret-type": "cluster",
-									"environment":                    "production",
-									"org":                            "bar",
+									"environment":             "production",
+									"org":                     "bar",
 								},
 								"annotations": map[string]string{
 									"foo.example.com": "production",
@@ -748,8 +748,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 							"metadata": map[string]any{
 								"labels": map[string]string{
 									"cd.hanzo.ai/secret-type": "cluster",
-									"environment":                    "staging",
-									"org":                            "foo",
+									"environment":             "staging",
+									"org":                     "foo",
 								},
 								"annotations": map[string]string{
 									"foo.example.com": "staging",
@@ -801,8 +801,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 							"metadata": map[string]any{
 								"labels": map[string]string{
 									"cd.hanzo.ai/secret-type": "cluster",
-									"environment":                    "production",
-									"org":                            "bar",
+									"environment":             "production",
+									"org":                     "bar",
 								},
 								"annotations": map[string]string{
 									"foo.example.com": "production",
@@ -820,8 +820,8 @@ func TestGenerateParamsGoTemplate(t *testing.T) {
 							"metadata": map[string]any{
 								"labels": map[string]string{
 									"cd.hanzo.ai/secret-type": "cluster",
-									"environment":                    "staging",
-									"org":                            "foo",
+									"environment":             "staging",
+									"org":                     "foo",
 								},
 								"annotations": map[string]string{
 									"foo.example.com": "staging",

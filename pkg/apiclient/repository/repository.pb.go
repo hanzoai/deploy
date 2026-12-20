@@ -10,9 +10,9 @@ package repository
 import (
 	context "context"
 	fmt "fmt"
+	proto "github.com/gogo/protobuf/proto"
 	v1alpha1 "github.com/hanzoai/cd/pkg/apis/application/v1alpha1"
 	apiclient "github.com/hanzoai/cd/reposerver/apiclient"
-	proto "github.com/gogo/protobuf/proto"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"

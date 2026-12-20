@@ -54,10 +54,10 @@ import (
 	"github.com/hanzoai/cd/reposerver/apiclient"
 	mockrepoclient "github.com/hanzoai/cd/reposerver/apiclient/mocks"
 	"github.com/hanzoai/cd/test"
-	"github.com/hanzoai/cd/util/cd"
-	"github.com/hanzoai/cd/util/cd/normalizers"
 	cacheutil "github.com/hanzoai/cd/util/cache"
 	appstatecache "github.com/hanzoai/cd/util/cache/appstate"
+	"github.com/hanzoai/cd/util/cd"
+	"github.com/hanzoai/cd/util/cd/normalizers"
 	"github.com/hanzoai/cd/util/settings"
 	utilTest "github.com/hanzoai/cd/util/test"
 )

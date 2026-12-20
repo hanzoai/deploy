@@ -189,14 +189,14 @@ func TestTransForm(t *testing.T) {
 				MatchLabels: map[string]string{"server": "https://production-01.example.com"},
 			},
 			expected: []map[string]any{{
-				"metadata.annotations.foo.example.com":           "production",
+				"metadata.annotations.foo.example.com":    "production",
 				"metadata.labels.cd.hanzo.ai/secret-type": "cluster",
-				"metadata.labels.environment":                    "production",
-				"metadata.labels.org":                            "bar",
-				"name":                                           "production_01/west",
-				"nameNormalized":                                 "production-01-west",
-				"server":                                         "https://production-01.example.com",
-				"project":                                        "",
+				"metadata.labels.environment":             "production",
+				"metadata.labels.org":                     "bar",
+				"name":                                    "production_01/west",
+				"nameNormalized":                          "production-01-west",
+				"server":                                  "https://production-01.example.com",
+				"project":                                 "",
 			}},
 		},
 		{
@@ -205,14 +205,14 @@ func TestTransForm(t *testing.T) {
 				MatchLabels: map[string]string{"server": "https://some-really-long-url-that-will-exceed-63-characters.com"},
 			},
 			expected: []map[string]any{{
-				"metadata.annotations.foo.example.com":           "production",
+				"metadata.annotations.foo.example.com":    "production",
 				"metadata.labels.cd.hanzo.ai/secret-type": "cluster",
-				"metadata.labels.environment":                    "production",
-				"metadata.labels.org":                            "bar",
-				"name":                                           "some-really-long-server-url",
-				"nameNormalized":                                 "some-really-long-server-url",
-				"server":                                         "https://some-really-long-url-that-will-exceed-63-characters.com",
-				"project":                                        "",
+				"metadata.labels.environment":             "production",
+				"metadata.labels.org":                     "bar",
+				"name":                                    "some-really-long-server-url",
+				"nameNormalized":                          "some-really-long-server-url",
+				"server":                                  "https://some-really-long-url-that-will-exceed-63-characters.com",
+				"project":                                 "",
 			}},
 		},
 	}
@@ -269,8 +269,8 @@ func TestTransFormGoTemplate(t *testing.T) {
 				"metadata": map[string]any{
 					"labels": map[string]string{
 						"cd.hanzo.ai/secret-type": "cluster",
-						"environment":                    "production",
-						"org":                            "bar",
+						"environment":             "production",
+						"org":                     "bar",
 					},
 					"annotations": map[string]string{
 						"foo.example.com": "production",
@@ -291,8 +291,8 @@ func TestTransFormGoTemplate(t *testing.T) {
 				"metadata": map[string]any{
 					"labels": map[string]string{
 						"cd.hanzo.ai/secret-type": "cluster",
-						"environment":                    "staging",
-						"org":                            "foo",
+						"environment":             "staging",
+						"org":                     "foo",
 					},
 					"annotations": map[string]string{
 						"foo.example.com": "staging",
@@ -323,8 +323,8 @@ func TestTransFormGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "production",
-							"org":                            "bar",
+							"environment":             "production",
+							"org":                     "bar",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "production",
@@ -339,8 +339,8 @@ func TestTransFormGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "production",
-							"org":                            "bar",
+							"environment":             "production",
+							"org":                     "bar",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "production",
@@ -370,8 +370,8 @@ func TestTransFormGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "staging",
-							"org":                            "foo",
+							"environment":             "staging",
+							"org":                     "foo",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "staging",
@@ -386,8 +386,8 @@ func TestTransFormGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "production",
-							"org":                            "bar",
+							"environment":             "production",
+							"org":                     "bar",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "production",
@@ -402,8 +402,8 @@ func TestTransFormGoTemplate(t *testing.T) {
 					"metadata": map[string]any{
 						"labels": map[string]string{
 							"cd.hanzo.ai/secret-type": "cluster",
-							"environment":                    "production",
-							"org":                            "bar",
+							"environment":             "production",
+							"org":                     "bar",
 						},
 						"annotations": map[string]string{
 							"foo.example.com": "production",
@@ -426,8 +426,8 @@ func TestTransFormGoTemplate(t *testing.T) {
 				"metadata": map[string]any{
 					"labels": map[string]string{
 						"cd.hanzo.ai/secret-type": "cluster",
-						"environment":                    "staging",
-						"org":                            "foo",
+						"environment":             "staging",
+						"org":                     "foo",
 					},
 					"annotations": map[string]string{
 						"foo.example.com": "staging",
@@ -494,8 +494,8 @@ func getMockClusterGenerator() Generator {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "staging",
-					"org":                            "foo",
+					"environment":             "staging",
+					"org":                     "foo",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "staging",
@@ -518,8 +518,8 @@ func getMockClusterGenerator() Generator {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "production",
-					"org":                            "bar",
+					"environment":             "production",
+					"org":                     "bar",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "production",
@@ -542,8 +542,8 @@ func getMockClusterGenerator() Generator {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "production",
-					"org":                            "bar",
+					"environment":             "production",
+					"org":                     "bar",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "production",
@@ -622,9 +622,9 @@ func TestInterpolateGenerator(t *testing.T) {
 			Selector: metav1.LabelSelector{
 				MatchLabels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"path-basename":                  "{{path.basename}}",
-					"path-zero":                      "{{path[0]}}",
-					"path-full":                      "{{path}}",
+					"path-basename":           "{{path.basename}}",
+					"path-zero":               "{{path[0]}}",
+					"path-full":               "{{path}}",
 				},
 			},
 		},
@@ -675,11 +675,11 @@ func TestInterpolateGenerator_go(t *testing.T) {
 		Clusters: &argov1alpha1.ClusterGenerator{
 			Selector: metav1.LabelSelector{
 				MatchLabels: map[string]string{
-					"cd.hanzo.ai/secret-type": "cluster",
-					"path-basename":                  "{{base .path.path}}",
-					"path-zero":                      "{{index .path.segments 0}}",
-					"path-full":                      "{{.path.path}}",
-					"kubernetes.io/environment":      `{{default "foo" .my_label}}`,
+					"cd.hanzo.ai/secret-type":   "cluster",
+					"path-basename":             "{{base .path.path}}",
+					"path-zero":                 "{{index .path.segments 0}}",
+					"path-full":                 "{{.path.path}}",
+					"kubernetes.io/environment": `{{default "foo" .my_label}}`,
 				},
 			},
 		},

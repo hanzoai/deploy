@@ -15,9 +15,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/hanzoai/cd/gitops-engine/pkg/health"
 	glob "github.com/bmatcuk/doublestar/v4"
 	"github.com/golang/groupcache/lru"
+	"github.com/hanzoai/cd/gitops-engine/pkg/health"
 	lua "github.com/yuin/gopher-lua"
 	"k8s.io/apimachinery/pkg/apis/meta/v1/unstructured"
 	"k8s.io/apimachinery/pkg/runtime/schema"

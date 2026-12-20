@@ -38,8 +38,8 @@ func TestGenerateParamsForDuckType(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "staging",
-					"org":                            "foo",
+					"environment":             "staging",
+					"org":                     "foo",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "staging",
@@ -62,8 +62,8 @@ func TestGenerateParamsForDuckType(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "production",
-					"org":                            "bar",
+					"environment":             "production",
+					"org":                     "bar",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "production",
@@ -370,8 +370,8 @@ func TestGenerateParamsForDuckTypeGoTemplate(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "staging",
-					"org":                            "foo",
+					"environment":             "staging",
+					"org":                     "foo",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "staging",
@@ -394,8 +394,8 @@ func TestGenerateParamsForDuckTypeGoTemplate(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "production",
-					"org":                            "bar",
+					"environment":             "production",
+					"org":                     "bar",
 				},
 				Annotations: map[string]string{
 					"foo.example.com": "production",

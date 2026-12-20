@@ -592,7 +592,7 @@ func TestInterpolatedMatrixGenerate(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "dev",
+					"environment":             "dev",
 				},
 			},
 			Data: map[string][]byte{
@@ -612,7 +612,7 @@ func TestInterpolatedMatrixGenerate(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "prod",
+					"environment":             "prod",
 				},
 			},
 			Data: map[string][]byte{
@@ -728,7 +728,7 @@ func TestInterpolatedMatrixGenerateGoTemplate(t *testing.T) {
 					"project":        "",
 					"metadata": map[string]any{
 						"labels": map[string]string{
-							"environment":                    "dev",
+							"environment":             "dev",
 							"cd.hanzo.ai/secret-type": "cluster",
 						},
 					},
@@ -745,7 +745,7 @@ func TestInterpolatedMatrixGenerateGoTemplate(t *testing.T) {
 					"project":        "",
 					"metadata": map[string]any{
 						"labels": map[string]string{
-							"environment":                    "prod",
+							"environment":             "prod",
 							"cd.hanzo.ai/secret-type": "cluster",
 						},
 					},
@@ -765,7 +765,7 @@ func TestInterpolatedMatrixGenerateGoTemplate(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "dev",
+					"environment":             "dev",
 				},
 			},
 			Data: map[string][]byte{
@@ -785,7 +785,7 @@ func TestInterpolatedMatrixGenerateGoTemplate(t *testing.T) {
 				Namespace: "namespace",
 				Labels: map[string]string{
 					"cd.hanzo.ai/secret-type": "cluster",
-					"environment":                    "prod",
+					"environment":             "prod",
 				},
 			},
 			Data: map[string][]byte{
@@ -1308,7 +1308,7 @@ func clusterSecret() *corev1.Secret {
 			Namespace: "cd",
 			Labels: map[string]string{
 				"cd.hanzo.ai/secret-type": "cluster",
-				"environment":                    "guestbook",
+				"environment":             "guestbook",
 			},
 		},
 		Data: map[string][]byte{

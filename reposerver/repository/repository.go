@@ -28,15 +28,15 @@ import (
 
 	"github.com/hanzoai/cd/util/oci"
 
-	"github.com/hanzoai/cd/gitops-engine/pkg/utils/kube"
-	textutils "github.com/hanzoai/cd/gitops-engine/pkg/utils/text"
-	"github.com/hanzoai/cd/util/vendored/sync"
 	jsonpatch "github.com/evanphx/json-patch"
 	gogit "github.com/go-git/go-git/v5"
 	"github.com/golang/protobuf/ptypes/empty"
 	"github.com/google/go-jsonnet"
 	"github.com/google/uuid"
 	grpc_retry "github.com/grpc-ecosystem/go-grpc-middleware/v2/interceptors/retry"
+	"github.com/hanzoai/cd/gitops-engine/pkg/utils/kube"
+	textutils "github.com/hanzoai/cd/gitops-engine/pkg/utils/text"
+	"github.com/hanzoai/cd/util/vendored/sync"
 	log "github.com/sirupsen/logrus"
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/attribute"

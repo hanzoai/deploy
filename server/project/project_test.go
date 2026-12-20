@@ -9,9 +9,9 @@ import (
 	"github.com/hanzoai/cd/util/cd"
 	"github.com/hanzoai/cd/util/db"
 
-	"github.com/hanzoai/cd/util/vendored/sync"
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/google/uuid"
+	"github.com/hanzoai/cd/util/vendored/sync"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/grpc/codes"

@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/cd/gitops-engine/pkg/utils/kube/kubetest"
 	"github.com/golang-jwt/jwt/v5"
+	"github.com/hanzoai/cd/gitops-engine/pkg/utils/kube/kubetest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"

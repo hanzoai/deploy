@@ -10,11 +10,11 @@ package application
 import (
 	context "context"
 	fmt "fmt"
+	github_com_gogo_protobuf_proto "github.com/gogo/protobuf/proto"
+	proto "github.com/gogo/protobuf/proto"
 	events "github.com/hanzoai/cd/pkg/apiclient/events"
 	v1alpha1 "github.com/hanzoai/cd/pkg/apis/application/v1alpha1"
 	apiclient "github.com/hanzoai/cd/reposerver/apiclient"
-	github_com_gogo_protobuf_proto "github.com/gogo/protobuf/proto"
-	proto "github.com/gogo/protobuf/proto"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"

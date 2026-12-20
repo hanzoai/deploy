@@ -93,7 +93,7 @@ type ApplicationSetReconciler struct {
 	Scheme               *runtime.Scheme
 	Recorder             record.EventRecorder
 	Generators           map[string]generators.Generator
-	DB               db.DB
+	DB                   db.DB
 	KubeClientset        kubernetes.Interface
 	Policy               argov1alpha1.ApplicationsSyncPolicy
 	EnablePolicyOverride bool

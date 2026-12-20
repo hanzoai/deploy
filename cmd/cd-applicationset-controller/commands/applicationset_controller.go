@@ -59,7 +59,7 @@ func NewCommand() *cobra.Command {
 		webhookAddr                  string
 		enableLeaderElection         bool
 		applicationSetNamespaces     []string
-		cdRepoServer             string
+		cdRepoServer                 string
 		policy                       string
 		enablePolicyOverride         bool
 		debugLog                     bool
@@ -262,7 +262,7 @@ func NewCommand() *cobra.Command {
 				Policy:                       policyObj,
 				EnablePolicyOverride:         enablePolicyOverride,
 				KubeClientset:                k8sClient,
-				DB:                       argoCDDB,
+				DB:                           argoCDDB,
 				ArgoCDNamespace:              namespace,
 				ApplicationSetNamespaces:     applicationSetNamespaces,
 				EnableProgressiveSyncs:       enableProgressiveSyncs,

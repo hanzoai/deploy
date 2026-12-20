@@ -30,9 +30,9 @@ import (
 
 	gocache "github.com/patrickmn/go-cache"
 
+	"github.com/bradleyfalzon/ghinstallation/v2"
 	argoio "github.com/hanzoai/cd/gitops-engine/pkg/utils/io"
 	"github.com/hanzoai/cd/gitops-engine/pkg/utils/text"
-	"github.com/bradleyfalzon/ghinstallation/v2"
 	log "github.com/sirupsen/logrus"
 
 	"github.com/hanzoai/cd/common"

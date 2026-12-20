@@ -14,11 +14,11 @@ import (
 
 	cdcommon "github.com/hanzoai/cd/common"
 
+	jsonpatch "github.com/evanphx/json-patch"
 	gitopsDiff "github.com/hanzoai/cd/gitops-engine/pkg/diff"
 	"github.com/hanzoai/cd/gitops-engine/pkg/sync"
 	"github.com/hanzoai/cd/gitops-engine/pkg/sync/common"
 	"github.com/hanzoai/cd/gitops-engine/pkg/utils/kube"
-	jsonpatch "github.com/evanphx/json-patch"
 	log "github.com/sirupsen/logrus"
 	otel_codes "go.opentelemetry.io/otel/codes"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
